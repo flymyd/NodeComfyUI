@@ -1,0 +1,8 @@
+node_modules
+node_modules/*
+dist
+dist/*
+script
+script/*
+api.json
+workflow.json

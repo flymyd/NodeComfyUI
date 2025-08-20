@@ -1,0 +1,29 @@
+{
+  "name": "comfyui-node-sdk",
+  "version": "1.0.0",
+  "description": "ComfyUI Node.js SDK for image upload and workflow execution",
+  "type": "module",
+  "main": "sdk-v2/comfyui-sdk.js",
+  "scripts": {
+    "sdk-v1:example": "node sdk-v1/example_usage.js",
+    "sdk-v1:test": "node sdk-v1/test_comfyui_node.js",
+    "sdk-v2:example": "node sdk-v2/example-usage.js",
+    "sdk-v2:test-upload": "node -e \"import('./sdk-v2/example-usage.js').then(m => m.imageUploadExample('./test-image.png', 'test.png'))\"",
+    "sdk-v2:test-workflow": "node -e \"import('./sdk-v2/example-usage.js').then(m => m.simpleWorkflowExample())\"",
+    "sdk-v2:run-all-examples": "node -e \"import('./sdk-v2/example-usage.js').then(m => m.runAllExamples())\"",
+    "third-party:demo": "node third-party/demo.js",
+    "third-party:workflow": "node third-party/run_workflow.js"
+  },
+  "keywords": ["comfyui", "ai", "image-generation", "workflow", "sdk"],
+  "author": "ComfyUI SDK",
+  "license": "MIT",
+  "dependencies": {
+    "@stable-canvas/comfyui-client": "^1.4.3",
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0",
+    "isomorphic-ws": "^5.0.0",
+    "node-fetch": "^3.3.2",
+    "uuid": "^11.1.0",
+    "ws": "^8.18.3"
+  }
+}
